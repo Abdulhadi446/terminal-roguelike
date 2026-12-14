@@ -1,0 +1,365 @@
+{
+  "bases": [
+    {
+      "id": "rusted_sword", "name": "Rusted Sword", "category": "weapon", "slot": "weapon",
+      "glyph": "/", "color": "#a89888", "depth": [1, 4], "weight": 10, "value": 8,
+      "combat": {"dice": "1d6", "range": 1, "crit": 0, "element": "physical"},
+      "stats": {"power": 1}, "tags": ["blade"], "lore": "Someone died holding this. Probably not you."
+    },
+    {
+      "id": "iron_sword", "name": "Iron Sword", "category": "weapon", "slot": "weapon",
+      "glyph": "/", "color": "#c8d0d8", "depth": [1, 12], "weight": 8, "value": 70,
+      "combat": {"dice": "1d8", "range": 1, "element": "physical"},
+      "stats": {"power": 3}, "tags": ["blade"], "lore": "Honest steel, slightly bent."
+    },
+    {
+      "id": "dagger", "name": "Dagger", "category": "weapon", "slot": "weapon",
+      "glyph": "/", "color": "#bfd8e8", "depth": [1, 12], "weight": 9, "value": 30,
+      "combat": {"dice": "1d4", "range": 1, "crit": 12, "element": "physical"},
+      "stats": {"power": 2, "speed": 5}, "tags": ["blade", "light"], "lore": "For close conversations."
+    },
+    {
+      "id": "warhammer", "name": "Warhammer", "category": "weapon", "slot": "weapon",
+      "glyph": "!", "color": "#8a94a6", "depth": [2, 18], "weight": 6, "value": 90,
+      "combat": {"dice": "2d6", "range": 1, "crit": 3, "knockback": 1, "element": "physical"},
+      "stats": {"power": 4, "speed": -10}, "tags": ["blunt", "heavy"], "lore": "The dungeon has many doors."
+    },
+    {
+      "id": "rapier", "name": "Rapier", "category": "weapon", "slot": "weapon",
+      "glyph": "/", "color": "#e8e3d5", "depth": [4, 20], "weight": 6, "value": 120,
+      "combat": {"dice": "1d6", "range": 1, "crit": 22, "element": "physical"},
+      "stats": {"power": 3, "accuracy": 5}, "tags": ["blade", "light"], "lore": "A duelist's answer to a crowded room."
+    },
+    {
+      "id": "spear", "name": "Spear", "category": "weapon", "slot": "weapon",
+      "glyph": "/", "color": "#c8b483", "depth": [2, 20], "weight": 7, "value": 65,
+      "combat": {"dice": "1d7", "range": 2, "element": "physical"},
+      "stats": {"power": 3}, "tags": ["polearm"], "lore": "Keeps the argument at a polite distance."
+    },
+    {
+      "id": "hunting_bow", "name": "Hunting Bow", "category": "weapon", "slot": "weapon",
+      "glyph": "}", "color": "#a88f5f", "depth": [1, 16], "weight": 7, "value": 80,
+      "combat": {"dice": "1d6", "range": 7, "projectile": "→", "element": "physical"},
+      "stats": {"power": 2, "accuracy": 3}, "tags": ["bow", "ranged"], "lore": "The string has been replaced more often than the owner."
+    },
+    {
+      "id": "crossbow", "name": "Crossbow", "category": "weapon", "slot": "weapon",
+      "glyph": "}", "color": "#8f7f4f", "depth": [6, 22], "weight": 5, "value": 150,
+      "combat": {"dice": "2d5", "range": 8, "projectile": "→", "element": "physical"},
+      "stats": {"power": 3, "speed": -5}, "tags": ["bow", "ranged", "heavy"], "lore": "Slow to load. Slower to argue with."
+    },
+    {
+      "id": "apprentice_staff", "name": "Apprentice Staff", "category": "weapon", "slot": "weapon",
+      "glyph": "/", "color": "#8f7fbf", "depth": [1, 14], "weight": 7, "value": 85,
+      "combat": {"dice": "1d5", "range": 5, "projectile": "✧", "element": "arcane"},
+      "stats": {"power": 1, "max_mp": 8}, "tags": ["staff", "arcane", "ranged"], "lore": "The varnish is mostly candle wax."
+    },
+    {
+      "id": "bone_wand", "name": "Bone Wand", "category": "weapon", "slot": "weapon",
+      "glyph": "/", "color": "#e8e3d5", "depth": [1, 16], "weight": 6, "value": 90,
+      "combat": {"dice": "1d4", "range": 4, "projectile": "·", "element": "necrotic"},
+      "stats": {"power": 1, "max_mp": 6}, "tags": ["wand", "necrotic", "ranged"], "lore": "It was a finger once. It still points."
+    },
+    {
+      "id": "gravewalker_staff", "name": "Gravewalker Staff", "category": "weapon", "slot": "weapon",
+      "glyph": "/", "color": "#b8a0d8", "depth": [8, 27], "weight": 3, "value": 380,
+      "set_id": "gravewalker", "rarity": "rare", "unique": true,
+      "combat": {"dice": "1d6", "range": 6, "projectile": "✧", "element": "necrotic"},
+      "stats": {"power": 2, "max_mp": 15, "luck": 2}, "tags": ["staff", "arcane", "ranged"],
+      "lore": "The graves walk where it points."
+    },
+    {
+      "id": "leather_armor", "name": "Leather Armor", "category": "armor", "slot": "armor",
+      "glyph": "[", "color": "#a88f5f", "depth": [1, 10], "weight": 12, "value": 40,
+      "stats": {"defense": 2}, "tags": ["light"], "lore": "Smells of smoke and someone else's sweat."
+    },
+    {
+      "id": "tattered_robe", "name": "Tattered Robe", "category": "armor", "slot": "armor",
+      "glyph": "[", "color": "#8f7fbf", "depth": [1, 12], "weight": 9, "value": 35,
+      "stats": {"defense": 1, "max_mp": 8}, "tags": ["cloth"], "lore": "The holes are structural."
+    },
+    {
+      "id": "chainmail", "name": "Chainmail", "category": "armor", "slot": "armor",
+      "glyph": "[", "color": "#8a94a6", "depth": [4, 20], "weight": 8, "value": 120,
+      "stats": {"defense": 5, "speed": -8, "evasion": -4}, "tags": ["heavy"], "lore": "Every link was someone's afternoon."
+    },
+    {
+      "id": "plate_armor", "name": "Plate Armor", "category": "armor", "slot": "armor",
+      "glyph": "[", "color": "#c8d0d8", "depth": [9, 27], "weight": 4, "value": 300,
+      "stats": {"defense": 8, "speed": -15, "evasion": -8}, "tags": ["heavy"], "lore": "A fortress with legs, if the legs cooperate."
+    },
+    {
+      "id": "gravewalker_shroud", "name": "Gravewalker Shroud", "category": "armor", "slot": "armor",
+      "glyph": "[", "color": "#5f4f7f", "depth": [8, 27], "weight": 3, "value": 400,
+      "set_id": "gravewalker", "rarity": "rare", "unique": true,
+      "stats": {"defense": 4, "max_hp": 10}, "tags": ["cloth", "set"],
+      "lore": "Woven from the quiet after a funeral."
+    },
+    {
+      "id": "iron_helm", "name": "Iron Helm", "category": "helm", "slot": "helm",
+      "glyph": "[", "color": "#9fa8b4", "depth": [1, 20], "weight": 8, "value": 60,
+      "stats": {"defense": 1}, "tags": ["heavy"], "lore": "Dented in a shape that suggests foresight."
+    },
+    {
+      "id": "gravewalker_crown", "name": "Gravewalker Crown", "category": "helm", "slot": "helm",
+      "glyph": "[", "color": "#b8a0d8", "depth": [8, 27], "weight": 3, "value": 360,
+      "set_id": "gravewalker", "rarity": "rare", "unique": true,
+      "stats": {"defense": 2, "max_mp": 10, "luck": 3}, "tags": ["set"],
+      "lore": "A crown for a kingdom with no living subjects."
+    },
+    {
+      "id": "leather_gloves", "name": "Leather Gloves", "category": "gloves", "slot": "gloves",
+      "glyph": "[", "color": "#a88f5f", "depth": [1, 18], "weight": 8, "value": 25,
+      "stats": {"accuracy": 2}, "tags": ["light"], "lore": "Good for holding things. Increasingly, a weapon."
+    },
+    {
+      "id": "swift_boots", "name": "Swift Boots", "category": "boots", "slot": "boots",
+      "glyph": "[", "color": "#7fbf9f", "depth": [2, 20], "weight": 6, "value": 110,
+      "stats": {"speed": 8, "evasion": 3}, "tags": ["light"], "lore": "Their previous owner is still running."
+    },
+    {
+      "id": "buckler", "name": "Buckler", "category": "shield", "slot": "offhand",
+      "glyph": ")", "color": "#a88f5f", "depth": [1, 14], "weight": 10, "value": 45,
+      "stats": {"defense": 2}, "tags": ["shield"], "lore": "A small no."
+    },
+    {
+      "id": "tower_shield", "name": "Tower Shield", "category": "shield", "slot": "offhand",
+      "glyph": ")", "color": "#8a94a6", "depth": [5, 24], "weight": 5, "value": 160,
+      "stats": {"defense": 5, "evasion": -3}, "tags": ["shield", "heavy"], "lore": "It has stopped better things than you."
+    },
+    {
+      "id": "ring_vigor", "name": "Ring of Vigor", "category": "ring", "slot": "ring", "appearance": "ring",
+      "glyph": "o", "color": "#e05d6f", "depth": [1, 24], "weight": 8, "value": 120,
+      "stats": {"max_hp": 8}, "tags": ["ring"], "lore": "The stone beats faintly."
+    },
+    {
+      "id": "ring_focus", "name": "Ring of Focus", "category": "ring", "slot": "ring", "appearance": "ring",
+      "glyph": "o", "color": "#6c9ce8", "depth": [1, 24], "weight": 8, "value": 120,
+      "stats": {"max_mp": 10}, "tags": ["ring"], "lore": "A thought, held still."
+    },
+    {
+      "id": "ring_fortune", "name": "Ring of Fortune", "category": "ring", "slot": "ring", "appearance": "ring",
+      "glyph": "o", "color": "#e0b45c", "depth": [5, 27], "weight": 4, "value": 240,
+      "stats": {"luck": 4}, "tags": ["ring"], "lore": "It was found under a ladder, inside a black cat."
+    },
+    {
+      "id": "amulet_ward", "name": "Amulet of Warding", "category": "amulet", "slot": "amulet", "appearance": "amulet",
+      "glyph": "\"", "color": "#64d8cb", "depth": [3, 27], "weight": 6, "value": 200,
+      "stats": {"defense": 2}, "tags": ["amulet"], "lore": "A small circle that insists on being unbroken."
+    },
+    {
+      "id": "gravewalker_signet", "name": "Gravewalker Signet", "category": "ring", "slot": "ring", "appearance": "ring",
+      "glyph": "o", "color": "#b8a0d8", "depth": [8, 27], "weight": 3, "value": 300,
+      "set_id": "gravewalker", "rarity": "rare", "unique": true,
+      "stats": {"luck": 2, "max_mp": 8}, "tags": ["ring", "set"],
+      "lore": "The seal is a door. The door is a mouth."
+    },
+    {
+      "id": "potion_healing", "name": "Healing Potion", "category": "potion", "appearance": "potion",
+      "glyph": "!", "color": "#e05d6f", "depth": [1, 27], "weight": 12, "value": 35,
+      "stackable": true, "effect": {"kind": "heal", "dice": "2d8+8"}, "tags": ["potion"],
+      "lore": "Tastes of copper and bad decisions mending."
+    },
+    {
+      "id": "potion_mana", "name": "Mana Potion", "category": "potion", "appearance": "potion",
+      "glyph": "!", "color": "#6c9ce8", "depth": [1, 27], "weight": 10, "value": 40,
+      "stackable": true, "effect": {"kind": "mana", "dice": "2d6+6"}, "tags": ["potion"],
+      "lore": "Cold going down. Warm behind the eyes."
+    },
+    {
+      "id": "potion_might", "name": "Potion of Might", "category": "potion", "appearance": "potion",
+      "glyph": "!", "color": "#ff8c42", "depth": [2, 27], "weight": 7, "value": 55,
+      "stackable": true, "effect": {"kind": "status", "status": "might", "turns": 25, "potency": 1},
+      "tags": ["potion"], "lore": "The bottle flexes when you pick it up."
+    },
+    {
+      "id": "potion_antidote", "name": "Antidote", "category": "potion", "appearance": "potion",
+      "glyph": "!", "color": "#8fd8a8", "depth": [1, 27], "weight": 8, "value": 30,
+      "stackable": true, "effect": {"kind": "cure", "statuses": ["poison", "bleeding", "wet"]},
+      "tags": ["potion"], "lore": "A bitter argument against venom."
+    },
+    {
+      "id": "potion_fire_resist", "name": "Ember Ward", "category": "potion", "appearance": "potion",
+      "glyph": "!", "color": "#ffb347", "depth": [8, 27], "weight": 6, "value": 65,
+      "stackable": true, "effect": {"kind": "status", "status": "fortified", "turns": 30, "potency": 2, "resist": {"fire": 0.4}},
+      "tags": ["potion"], "lore": "Drink before the room starts glowing."
+    },
+    {
+      "id": "elixir_life", "name": "Elixir of Life", "category": "potion", "appearance": "potion",
+      "glyph": "!", "color": "#ff4f7f", "depth": [10, 27], "weight": 3, "value": 250,
+      "stackable": true, "effect": {"kind": "heal", "dice": "4d10+30"}, "tags": ["potion", "rare"],
+      "lore": "A second chance with a cork in it."
+    },
+    {
+      "id": "scroll_identify", "name": "Scroll of Identification", "category": "scroll", "appearance": "scroll",
+      "glyph": "?", "color": "#e8e3d5", "depth": [1, 27], "weight": 10, "value": 45,
+      "stackable": true, "effect": {"kind": "identify"}, "tags": ["scroll"],
+      "lore": "The ink rearranges itself to point at things."
+    },
+    {
+      "id": "scroll_fireball", "name": "Scroll of Fireball", "category": "scroll", "appearance": "scroll",
+      "glyph": "?", "color": "#ff8c42", "depth": [2, 27], "weight": 7, "value": 90,
+      "stackable": true, "use_spell": "fireball", "tags": ["scroll"],
+      "lore": "A short, warm sentence."
+    },
+    {
+      "id": "scroll_teleport", "name": "Scroll of Blink", "category": "scroll", "appearance": "scroll",
+      "glyph": "?", "color": "#c07fff", "depth": [3, 27], "weight": 6, "value": 80,
+      "stackable": true, "use_spell": "blink", "tags": ["scroll"],
+      "lore": "You are already elsewhere."
+    },
+    {
+      "id": "scroll_magic_map", "name": "Scroll of Mapping", "category": "scroll", "appearance": "scroll",
+      "glyph": "?", "color": "#7fd8ff", "depth": [3, 27], "weight": 6, "value": 70,
+      "stackable": true, "effect": {"kind": "map"}, "tags": ["scroll"],
+      "lore": "The dungeon rolls over and shows its belly."
+    },
+    {
+      "id": "scroll_remove_curse", "name": "Scroll of Cleansing", "category": "scroll", "appearance": "scroll",
+      "glyph": "?", "color": "#e0b45c", "depth": [4, 27], "weight": 5, "value": 100,
+      "stackable": true, "effect": {"kind": "remove_curse"}, "tags": ["scroll"],
+      "lore": "A formal apology to your equipment."
+    },
+    {
+      "id": "wand_spark", "name": "Wand of Sparks", "category": "wand", "appearance": "wand",
+      "glyph": "⁄", "color": "#e0b45c", "depth": [1, 18], "weight": 8, "value": 100,
+      "use_spell": "spark", "charges": [5, 8], "tags": ["wand"],
+      "lore": "A tiny lightning argument."
+    },
+    {
+      "id": "wand_frost", "name": "Wand of Hoarfrost", "category": "wand", "appearance": "wand",
+      "glyph": "⁄", "color": "#8fd8e8", "depth": [4, 24], "weight": 6, "value": 160,
+      "use_spell": "ice_shard", "charges": [4, 7], "tags": ["wand"],
+      "lore": "The tip is always cold, even in the fire levels."
+    },
+    {
+      "id": "wand_lightning", "name": "Wand of Thunder", "category": "wand", "appearance": "wand",
+      "glyph": "⁄", "color": "#bfe8ff", "depth": [8, 27], "weight": 4, "value": 220,
+      "use_spell": "lightning_bolt", "charges": [3, 5], "tags": ["wand"],
+      "lore": "It smells of rain that has not fallen yet."
+    },
+    {
+      "id": "ration", "name": "Dried Ration", "category": "food", "appearance": "food",
+      "glyph": "%", "color": "#c8b483", "depth": [1, 27], "weight": 12, "value": 15,
+      "stackable": true, "effect": {"kind": "food", "nutrition": 380}, "tags": ["food"],
+      "lore": "Bread, mostly. There is a nail in it."
+    },
+    {
+      "id": "mushroom_red", "name": "Red Cap Mushroom", "category": "food", "appearance": "food",
+      "glyph": "%", "color": "#e05d6f", "depth": [1, 24], "weight": 9, "value": 18,
+      "stackable": true, "effect": {"kind": "food", "nutrition": 250, "heal": "1d6"}, "tags": ["food", "ingredient"],
+      "lore": "Warm and cheerful. Possibly poisonous."
+    },
+    {
+      "id": "mushroom_blue", "name": "Blue Cap Mushroom", "category": "food", "appearance": "food",
+      "glyph": "%", "color": "#6c9ce8", "depth": [1, 24], "weight": 9, "value": 18,
+      "stackable": true, "effect": {"kind": "food", "nutrition": 250, "mana": "1d6"}, "tags": ["food", "ingredient"],
+      "lore": "It tastes like a memory of rain."
+    },
+    {
+      "id": "torch", "name": "Torch", "category": "tool",
+      "glyph": "(", "color": "#ffb347", "depth": [1, 27], "weight": 12, "value": 12,
+      "stackable": true, "effect": {"kind": "fuel", "amount": 700}, "tags": ["light"],
+      "lore": "Fire on a stick. The dungeon's oldest technology."
+    },
+    {
+      "id": "herb_blue", "name": "Blue Herb", "category": "ingredient",
+      "glyph": "\"", "color": "#6c9ce8", "depth": [1, 27], "weight": 12, "value": 8,
+      "stackable": true, "tags": ["ingredient"], "lore": "Cool to the touch. Good in tea and worse in potions."
+    },
+    {
+      "id": "herb_red", "name": "Red Herb", "category": "ingredient",
+      "glyph": "\"", "color": "#e05d6f", "depth": [1, 27], "weight": 12, "value": 8,
+      "stackable": true, "tags": ["ingredient"], "lore": "It stains your fingers like a small confession."
+    },
+    {
+      "id": "crystal_dust", "name": "Crystal Dust", "category": "ingredient",
+      "glyph": "*", "color": "#bfe8ff", "depth": [2, 27], "weight": 9, "value": 14,
+      "stackable": true, "tags": ["ingredient"], "lore": "Ground from something that used to be a door."
+    },
+    {
+      "id": "ash_root", "name": "Ash Root", "category": "ingredient",
+      "glyph": "%", "color": "#8a8490", "depth": [6, 27], "weight": 8, "value": 20,
+      "stackable": true, "tags": ["ingredient"], "lore": "It grows only where something burned badly."
+    },
+    {
+      "id": "void_salt", "name": "Void Salt", "category": "ingredient",
+      "glyph": "*", "color": "#c07fff", "depth": [20, 27], "weight": 5, "value": 40,
+      "stackable": true, "tags": ["ingredient"], "lore": "It tastes like the pause before an answer."
+    },
+    {
+      "id": "monster_eye", "name": "Pickled Eye", "category": "ingredient",
+      "glyph": "o", "color": "#d8d3c0", "depth": [1, 27], "weight": 7, "value": 12,
+      "stackable": true, "tags": ["ingredient"], "lore": "It follows the spoon."
+    },
+    {
+      "id": "key_iron", "name": "Iron Key", "category": "key",
+      "glyph": "⌐", "color": "#e0b45c", "depth": [1, 27], "weight": 8, "value": 30,
+      "tags": ["key", "iron"], "lore": "It opens something. That is the whole promise of a key."
+    },
+    {
+      "id": "key_bone", "name": "Bone Key", "category": "key",
+      "glyph": "⌐", "color": "#d8d3c0", "depth": [4, 27], "weight": 5, "value": 55,
+      "tags": ["key", "bone"], "lore": "The teeth are not for locks."
+    },
+    {
+      "id": "ember_heart", "name": "Ember Heart", "category": "amulet", "slot": "amulet", "appearance": "amulet",
+      "glyph": "\"", "color": "#ff6b35", "depth": [12, 27], "weight": 1, "value": 700,
+      "artifact": true, "unique": true, "rarity": "artifact",
+      "stats": {"max_hp": 20, "power": 2}, "tags": ["artifact", "amulet", "fire"],
+      "meta": {"passive": "ember_aura"},
+      "lore": "It beats. The foundry hears it and answers."
+    },
+    {
+      "id": "crown_of_hollows", "name": "Crown of Hollows", "category": "helm", "slot": "helm",
+      "glyph": "[", "color": "#ff4f7f", "depth": [24, 27], "weight": 1, "value": 900,
+      "artifact": true, "unique": true, "rarity": "artifact",
+      "stats": {"max_mp": 20, "luck": 5, "perception": 2}, "tags": ["artifact", "void"],
+      "meta": {"passive": "void_sight"},
+      "lore": "The inside is larger than the outside. Something is wearing it backwards."
+    }
+  ],
+  "appearances": {
+    "potion": ["murky", "bubbling", "oily", "fizzing", "silver-flecked", "violet", "sickly-sweet", "smoking", "pearl", "black", "honey-thick", "frosted", "writhing", "seething", "cloudy", "amber", "red-striped", "green", "ashen", "glowing"],
+    "scroll": ["curled", "ash-stained", "gilded", "blood-spotted", "crackling", "mildewed", "eel-skin", "star-charted", "singed", "wax-sealed", "mirror-inked", "salt-crusted", "folded", "blank", "screaming", "warm", "blue-inked", "torn", "royal", "whispering"],
+    "wand": ["twisted", "bone", "glass", "iron-wrapped", "singing", "crooked", "salvaged", "gnarled", "silver-tipped", "hollow", "cracked", "humming"],
+    "ring": ["copper", "obsidian", "tarnished", "plain", "warm", "moonstone", "serpent", "ash", "sapphire", "thorned", "salt", "mirror"],
+    "amulet": ["bone", "sunburst", "closed eye", "iron", "singing", "drowned", "moth", "key"],
+    "weapon": ["notched", "weeping", "burnt", "silvered", "kingsblood", "rust-flecked"],
+    "armor": ["moth-eaten", "dented", "gilded", "sodden", "patchwork", "smoke-stained"]
+  },
+  "affixes": {
+    "prefixes": [
+      {"id": "flaming", "name": "Flaming", "type": "prefix", "rarity": "uncommon", "slots": ["weapon"], "stats": {"power": 2}, "element": "fire", "effects": [{"status": "burning", "chance": 0.25, "turns": 3}], "value_mult": 1.5},
+      {"id": "frostforged", "name": "Frostforged", "type": "prefix", "rarity": "uncommon", "slots": ["weapon"], "stats": {"power": 1}, "element": "cold", "effects": [{"status": "chilled", "chance": 0.3, "turns": 3}], "value_mult": 1.5},
+      {"id": "vampiric", "name": "Vampiric", "type": "prefix", "rarity": "rare", "slots": ["weapon"], "stats": {"power": 2}, "effects": [{"lifesteal": 0.2}], "value_mult": 2.2},
+      {"id": "keen", "name": "Keen", "type": "prefix", "rarity": "uncommon", "slots": ["weapon"], "stats": {"accuracy": 6, "power": 1}, "value_mult": 1.4},
+      {"id": "runed", "name": "Runed", "type": "prefix", "rarity": "rare", "slots": ["weapon", "armor", "helm", "ring", "amulet"], "stats": {"max_mp": 8, "power": 1}, "value_mult": 1.8},
+      {"id": "sturdy", "name": "Sturdy", "type": "prefix", "rarity": "uncommon", "slots": ["armor", "helm", "shield", "boots", "gloves"], "stats": {"defense": 2}, "value_mult": 1.4},
+      {"id": "blessed", "name": "Blessed", "type": "prefix", "rarity": "rare", "slots": ["weapon", "armor", "helm", "shield", "ring", "amulet"], "stats": {"luck": 2, "defense": 1}, "value_mult": 2.0},
+      {"id": "swift", "name": "Swift", "type": "prefix", "rarity": "uncommon", "slots": ["weapon", "boots", "ring"], "stats": {"speed": 6}, "value_mult": 1.6}
+    ],
+    "suffixes": [
+      {"id": "of_vigor", "name": "of Vigor", "type": "suffix", "rarity": "uncommon", "slots": ["ring", "amulet", "armor", "helm", "shield"], "stats": {"max_hp": 10}, "value_mult": 1.5},
+      {"id": "of_the_fox", "name": "of the Fox", "type": "suffix", "rarity": "uncommon", "slots": ["ring", "amulet", "boots", "helm"], "stats": {"evasion": 5, "luck": 1}, "value_mult": 1.5},
+      {"id": "of_ruin", "name": "of Ruin", "type": "suffix", "rarity": "rare", "slots": ["weapon"], "stats": {"power": 3, "speed": -4}, "value_mult": 2.0},
+      {"id": "of_warding", "name": "of Warding", "type": "suffix", "rarity": "uncommon", "slots": ["armor", "helm", "shield", "amulet", "ring"], "stats": {"defense": 2}, "value_mult": 1.5},
+      {"id": "of_the_mind", "name": "of the Mind", "type": "suffix", "rarity": "uncommon", "slots": ["helm", "ring", "amulet", "staff"], "stats": {"max_mp": 10, "perception": 1}, "value_mult": 1.5},
+      {"id": "of_thorns", "name": "of Thorns", "type": "suffix", "rarity": "rare", "slots": ["armor", "shield"], "stats": {"defense": 2}, "effects": [{"retaliate": 3}], "value_mult": 1.9},
+      {"id": "of_haste", "name": "of Haste", "type": "suffix", "rarity": "rare", "slots": ["boots", "ring"], "stats": {"speed": 10}, "value_mult": 2.1},
+      {"id": "of_light", "name": "of Light", "type": "suffix", "rarity": "uncommon", "slots": ["helm", "ring", "amulet"], "stats": {"perception": 2}, "effects": [{"light": 3}], "value_mult": 1.4}
+    ]
+  },
+  "sets": [
+    {
+      "id": "gravewalker",
+      "name": "Gravewalker Regalia",
+      "pieces": ["gravewalker_crown", "gravewalker_shroud", "gravewalker_signet", "gravewalker_staff"],
+      "bonuses": {
+        "2": {"desc": "You see the dead's faint outlines.", "perception": 2, "spirit_sight": true},
+        "3": {"desc": "Necrotic damage heals you for a portion.", "necrotic_lifesteal": 0.25, "max_mp": 10},
+        "4": {"desc": "Once per floor, death refuses you.", "deaths_door": true, "max_hp": 20}
+      }
+    }
+  ]
+}

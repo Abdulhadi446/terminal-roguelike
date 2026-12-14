@@ -1,0 +1,129 @@
+{
+  "classes": [
+    {
+      "id": "warrior", "name": "Warrior", "title": "The Last Oath", "glyph": "@", "color": "#e05d6f",
+      "hp": 36, "mp": 6,
+      "stats": {"power": 5, "defense": 4, "speed": 100, "accuracy": 78, "evasion": 4, "perception": 5, "luck": 1},
+      "unlock": {"initial": true},
+      "starting_kit": ["iron_sword", "leather_armor", "potion_healing", "ration", "torch"],
+      "starting_spells": [],
+      "ability": {
+        "id": "battle_cry", "name": "Battle Cry", "kind": "buff", "cooldown": 12, "mp": 0, "range": 0, "radius": 3,
+        "effects": [{"status": "might", "turns": 20, "potency": 1}],
+        "desc": "A shout that makes the body believe it is winning. Might for 20 turns."
+      },
+      "branches": ["Blade", "Bulwark", "Fury"],
+      "skills": [
+        {"id": "blade_mastery", "name": "Blade Mastery", "branch": "Blade", "tier": 1, "desc": "+1 Power. Your edges find the seam.", "requires": [], "stats": {"power": 1}},
+        {"id": "cleave", "name": "Cleave", "branch": "Blade", "tier": 2, "desc": "Melee attacks splash into one adjacent enemy.", "requires": ["blade_mastery"], "flags": ["cleave"]},
+        {"id": "executioner", "name": "Executioner", "branch": "Blade", "tier": 3, "desc": "+3 Power and +5 Accuracy. End conversations early.", "requires": ["cleave"], "stats": {"power": 3, "accuracy": 5}},
+        {"id": "iron_skin", "name": "Iron Skin", "branch": "Bulwark", "tier": 1, "desc": "+2 Defense. The blows become news.", "requires": [], "stats": {"defense": 2}},
+        {"id": "shield_wall", "name": "Shield Wall", "branch": "Bulwark", "tier": 2, "desc": "+3 Defense, -2 Evasion. Nothing gets through politely.", "requires": ["iron_skin"], "stats": {"defense": 3, "evasion": -2}},
+        {"id": "unbreakable", "name": "Unbreakable", "branch": "Bulwark", "tier": 3, "desc": "+20 Max HP and +2 Defense. The dungeon files you under 'infrastructure'.", "requires": ["shield_wall"], "stats": {"max_hp": 20, "defense": 2}},
+        {"id": "bloodlust", "name": "Bloodlust", "branch": "Fury", "tier": 1, "desc": "Heal 15% of melee damage dealt.", "requires": [], "flags": ["lifesteal_15"]},
+        {"id": "berserk", "name": "Berserk", "branch": "Fury", "tier": 2, "desc": "+3 Power, -2 Defense. The red mist is a friend.", "requires": ["bloodlust"], "stats": {"power": 3, "defense": -2}},
+        {"id": "deathless", "name": "Deathless", "branch": "Fury", "tier": 3, "desc": "Survive one fatal blow per floor at 1 HP.", "requires": ["berserk"], "flags": ["deaths_door"]}
+      ]
+    },
+    {
+      "id": "rogue", "name": "Rogue", "title": "The Honest Thief", "glyph": "@", "color": "#64d8cb",
+      "hp": 26, "mp": 8,
+      "stats": {"power": 4, "defense": 2, "speed": 118, "accuracy": 84, "evasion": 14, "perception": 7, "luck": 4},
+      "unlock": {"initial": true},
+      "starting_kit": ["dagger", "leather_armor", "potion_healing", "ration", "torch", "key_iron"],
+      "starting_spells": [],
+      "ability": {
+        "id": "shadow_step", "name": "Shadow Step", "kind": "teleport", "cooldown": 8, "mp": 0, "range": 6, "radius": 0,
+        "effects": [{"status": "invisible", "turns": 2}],
+        "desc": "Step through a shadow to a tile within 6. Briefly unseen."
+      },
+      "branches": ["Shadow", "Blade", "Luck"],
+      "skills": [
+        {"id": "nightstep", "name": "Nightstep", "branch": "Shadow", "tier": 1, "desc": "+8 Speed, +3 Evasion. The floor barely notices you.", "requires": [], "stats": {"speed": 8, "evasion": 3}},
+        {"id": "backstab", "name": "Backstab", "branch": "Shadow", "tier": 2, "desc": "Deal +60% damage to enemies that have not acted yet.", "requires": ["nightstep"], "flags": ["backstab"]},
+        {"id": "vanish", "name": "Vanish", "branch": "Shadow", "tier": 3, "desc": "Killing a foe turns you invisible for 3 turns.", "requires": ["backstab"], "flags": ["vanish_on_kill"]},
+        {"id": "venom_blades", "name": "Venom Blades", "branch": "Blade", "tier": 1, "desc": "Melee hits have a 25% chance to poison.", "requires": [], "flags": ["poison_on_hit"]},
+        {"id": "precision", "name": "Precision", "branch": "Blade", "tier": 2, "desc": "+2 Power, +6 Accuracy. Find the small gaps.", "requires": ["venom_blades"], "stats": {"power": 2, "accuracy": 6}},
+        {"id": "flurry", "name": "Flurry", "branch": "Blade", "tier": 3, "desc": "Melee attacks strike twice, the second at 50% damage.", "requires": ["precision"], "flags": ["flurry"]},
+        {"id": "fortune", "name": "Fortune", "branch": "Luck", "tier": 1, "desc": "+5 Luck. The dungeon's pockets open.", "requires": [], "stats": {"luck": 5}},
+        {"id": "loot_luck", "name": "Grave Robber", "branch": "Luck", "tier": 2, "desc": "+20% gold and a better class of junk.", "requires": ["fortune"], "flags": ["loot_luck"]},
+        {"id": "sixth_sense", "name": "Sixth Sense", "branch": "Luck", "tier": 3, "desc": "+3 Perception, detect traps automatically nearby.", "requires": ["loot_luck"], "stats": {"perception": 3}, "flags": ["detect_traps"]}
+      ]
+    },
+    {
+      "id": "mage", "name": "Mage", "title": "The Borrowed Flame", "glyph": "@", "color": "#6c9ce8",
+      "hp": 22, "mp": 26,
+      "stats": {"power": 2, "defense": 1, "speed": 96, "accuracy": 76, "evasion": 6, "perception": 8, "luck": 2},
+      "unlock": {"cost": 120},
+      "starting_kit": ["apprentice_staff", "tattered_robe", "potion_mana", "scroll_identify", "ration", "torch"],
+      "starting_spells": ["firebolt", "magic_missile"],
+      "ability": {
+        "id": "arcane_pulse", "name": "Arcane Pulse", "kind": "damage", "cooldown": 7, "mp": 0, "range": 0, "radius": 2,
+        "dice": "2d6", "element": "arcane", "knockback": 2,
+        "desc": "A ring of force shoves everything nearby away and hurts it."
+      },
+      "branches": ["Fire", "Frost", "Arcane"],
+      "skills": [
+        {"id": "kindling", "name": "Kindling", "branch": "Fire", "tier": 1, "desc": "+1 Power. Your fire burns a little more personally.", "requires": [], "stats": {"power": 1}},
+        {"id": "cinder_veil", "name": "Cinder Veil", "branch": "Fire", "tier": 2, "desc": "Immune to your own fire; +25% fire damage.", "requires": ["kindling"], "flags": ["fire_mastery"]},
+        {"id": "inferno", "name": "Inferno", "branch": "Fire", "tier": 3, "desc": "+15 Max MP, +2 Power. Learn Fireball.", "requires": ["cinder_veil"], "stats": {"max_mp": 15, "power": 2}, "spells": ["fireball"]},
+        {"id": "cold_snap", "name": "Cold Snap", "branch": "Frost", "tier": 1, "desc": "+1 Defense, +1 Perception. The air holds still around you.", "requires": [], "stats": {"defense": 1, "perception": 1}},
+        {"id": "glacier", "name": "Glacier", "branch": "Frost", "tier": 2, "desc": "+10 Max MP, +3 Defense. Slow and impossible to move.", "requires": ["cold_snap"], "stats": {"max_mp": 10, "defense": 3}},
+        {"id": "absolute_zero", "name": "Absolute Zero", "branch": "Frost", "tier": 3, "desc": "Cold spells freeze more often. Learn Frost Nova.", "requires": ["glacier"], "flags": ["cold_mastery"], "spells": ["frost_nova"]},
+        {"id": "mana_well", "name": "Mana Well", "branch": "Arcane", "tier": 1, "desc": "+15 Max MP. A deeper well.", "requires": [], "stats": {"max_mp": 15}},
+        {"id": "spell_focus", "name": "Spell Focus", "branch": "Arcane", "tier": 2, "desc": "+2 Power. Spells cost 1 less MP (minimum 1).", "requires": ["mana_well"], "stats": {"power": 2}, "flags": ["spell_focus"]},
+        {"id": "time_dilation", "name": "Time Dilation", "branch": "Arcane", "tier": 3, "desc": "+12 Speed. Learn Haste.", "requires": ["spell_focus"], "stats": {"speed": 12}, "spells": ["haste"]}
+      ]
+    },
+    {
+      "id": "ranger", "name": "Ranger", "title": "The Long Quiet", "glyph": "@", "color": "#b8ff7f",
+      "hp": 28, "mp": 12,
+      "stats": {"power": 4, "defense": 2, "speed": 110, "accuracy": 86, "evasion": 10, "perception": 9, "luck": 2},
+      "unlock": {"cost": 220},
+      "starting_kit": ["hunting_bow", "dagger", "leather_armor", "ration", "potion_healing", "torch"],
+      "starting_spells": [],
+      "ability": {
+        "id": "volley", "name": "Volley", "kind": "damage", "cooldown": 8, "mp": 0, "range": 8, "radius": 2,
+        "dice": "2d5", "element": "physical", "projectile": "➶",
+        "desc": "Rain arrows on a 2-tile radius. Keeps the conversation distant."
+      },
+      "branches": ["Marksman", "Beast", "Traps"],
+      "skills": [
+        {"id": "steady_aim", "name": "Steady Aim", "branch": "Marksman", "tier": 1, "desc": "+5 Accuracy, +1 Power. Exhale first.", "requires": [], "stats": {"accuracy": 5, "power": 1}},
+        {"id": "piercing_shot", "name": "Piercing Shot", "branch": "Marksman", "tier": 2, "desc": "Ranged attacks ignore 50% of defense.", "requires": ["steady_aim"], "flags": ["piercing"]},
+        {"id": "rain_of_arrows", "name": "Rain of Arrows", "branch": "Marksman", "tier": 3, "desc": "Ranged attacks hit one extra adjacent target.", "requires": ["piercing_shot"], "flags": ["rain_of_arrows"]},
+        {"id": "beast_tongue", "name": "Beast Tongue", "branch": "Beast", "tier": 1, "desc": "+10 Max HP. Animals hesitate.", "requires": [], "stats": {"max_hp": 10}, "flags": ["beast_peace"]},
+        {"id": "pack_bond", "name": "Pack Bond", "branch": "Beast", "tier": 2, "desc": "+2 Defense, +1 Power. Learn Call the Hunt.", "requires": ["beast_tongue"], "stats": {"defense": 2, "power": 1}, "spells": ["summon_wolf"]},
+        {"id": "wild_heart", "name": "Wild Heart", "branch": "Beast", "tier": 3, "desc": "+3 Power, regenerate 1 HP per 5 turns.", "requires": ["pack_bond"], "stats": {"power": 3}, "flags": ["wild_regen"]},
+        {"id": "trapper", "name": "Trapper", "branch": "Traps", "tier": 1, "desc": "Automatically spot traps within 3 tiles.", "requires": [], "flags": ["detect_traps"]},
+        {"id": "snare", "name": "Snare", "branch": "Traps", "tier": 2, "desc": "Your attacks slow enemies 20% of the time.", "requires": ["trapper"], "flags": ["snare_hit"]},
+        {"id": "hunters_patience", "name": "Hunter's Patience", "branch": "Traps", "tier": 3, "desc": "+4 Luck, +2 Perception. The dungeon starts leaving you gifts.", "requires": ["snare"], "stats": {"luck": 4, "perception": 2}}
+      ]
+    },
+    {
+      "id": "necromancer", "name": "Necromancer", "title": "The Kindly Grave", "glyph": "@", "color": "#c07fff",
+      "hp": 24, "mp": 22,
+      "stats": {"power": 3, "defense": 2, "speed": 100, "accuracy": 78, "evasion": 6, "perception": 7, "luck": 1},
+      "unlock": {"cost": 350},
+      "starting_kit": ["bone_wand", "tattered_robe", "potion_mana", "ration", "torch"],
+      "starting_spells": ["soul_drain"],
+      "ability": {
+        "id": "raise_dead", "name": "Raise Dead", "kind": "summon", "cooldown": 12, "mp": 0, "range": 3, "radius": 0,
+        "summon": "skeleton", "duration": 80, "count": 2,
+        "desc": "Raise two skeletons to fight for you. They are grateful, in their way."
+      },
+      "branches": ["Bone", "Spirit", "Blood"],
+      "skills": [
+        {"id": "bone_armor", "name": "Bone Armor", "branch": "Bone", "tier": 1, "desc": "+3 Defense. The ribs remember their job.", "requires": [], "stats": {"defense": 3}},
+        {"id": "marrow", "name": "Marrow", "branch": "Bone", "tier": 2, "desc": "+20 Max HP. You are difficult to finish.", "requires": ["bone_armor"], "stats": {"max_hp": 20}},
+        {"id": "ossuary", "name": "Ossuary", "branch": "Bone", "tier": 3, "desc": "Summons gain +50% HP and +20% damage.", "requires": ["marrow"], "flags": ["greater_summons"]},
+        {"id": "spirit_sight", "name": "Spirit Sight", "branch": "Spirit", "tier": 1, "desc": "+3 Perception. You see what is trying not to be seen.", "requires": [], "stats": {"perception": 3}, "flags": ["spirit_sight"]},
+        {"id": "soul_harvest", "name": "Soul Harvest", "branch": "Spirit", "tier": 2, "desc": "Necrotic damage heals you for 30%.", "requires": ["spirit_sight"], "flags": ["necro_lifesteal"]},
+        {"id": "haunt", "name": "Haunt", "branch": "Spirit", "tier": 3, "desc": "Killed foes have a 30% chance to rise as a temporary ghost ally.", "requires": ["soul_harvest"], "flags": ["haunt_kill"]},
+        {"id": "blood_price", "name": "Blood Price", "branch": "Blood", "tier": 1, "desc": "+10 Max MP. The well is deeper when it is red.", "requires": [], "stats": {"max_mp": 10}},
+        {"id": "crimson_rite", "name": "Crimson Rite", "branch": "Blood", "tier": 2, "desc": "+2 Power. Spells cost 1 less HP when out of mana.", "requires": ["blood_price"], "stats": {"power": 2}, "flags": ["blood_magic"]},
+        {"id": "exsanguinate", "name": "Exsanguinate", "branch": "Blood", "tier": 3, "desc": "+20% damage against bleeding foes; learn Life Tap.", "requires": ["crimson_rite"], "flags": ["exsanguinate"], "spells": ["life_tap"]}
+      ]
+    }
+  ]
+}

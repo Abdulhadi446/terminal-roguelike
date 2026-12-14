@@ -1,0 +1,118 @@
+{
+  "biomes": [
+    {
+      "id": "crypt",
+      "name": "The Sunken Crypt",
+      "names": ["The Sunken Crypt", "Halls of the Pale Choir", "The Ossuary Steps", "Weeping Vaults"],
+      "generator": "crypt",
+      "ambient": 34,
+      "description": "Cold flagstones, old prayers, and something that remembers your name.",
+      "palette": {"wall": "#5b5468", "wall2": "#433d52", "floor": "#8e879c", "accent": "#c9a227", "dark": "#0c0a12", "glow": "#7fd8ff"},
+      "monsters": ["skeleton", "crypt_rat", "ghoul", "wraith", "goblin_scrapper"],
+      "hazards": ["webs", "cursed_ground"],
+      "params": {"room_density": 0.55, "lit_rooms": 0.18}
+    },
+    {
+      "id": "caves",
+      "name": "The Gnawed Caves",
+      "names": ["The Gnawed Caves", "Boneworm Warrens", "The Rootless Deeps", "Chittering Dark"],
+      "generator": "caves",
+      "ambient": 18,
+      "description": "The walls breathe. The ceiling is too far away to trust.",
+      "palette": {"wall": "#4f4a44", "wall2": "#3a3632", "floor": "#8b8478", "accent": "#e0b45c", "dark": "#080706", "glow": "#8fd8a8"},
+      "monsters": ["cave_rat", "goblin_scrapper", "giant_bat", "slime", "kobold_archer"],
+      "hazards": ["gas_vents", "pit_traps"],
+      "params": {"fill": 0.46, "smooth": 4}
+    },
+    {
+      "id": "flooded",
+      "name": "The Drowned Archive",
+      "names": ["The Drowned Archive", "Tidebound Cloisters", "The Ink-Dark Shallows", "Library of Salt"],
+      "generator": "flooded",
+      "ambient": 28,
+      "description": "Every book here is waterlogged. Every page says the same thing: turn back.",
+      "palette": {"wall": "#3e5968", "wall2": "#2c4350", "floor": "#7794a0", "accent": "#64d8cb", "dark": "#060b0e", "glow": "#7fd8ff"},
+      "monsters": ["drowned_clerk", "tide_crab", "siren", "slime", "ghost"],
+      "hazards": ["deep_water", "electric_eels"],
+      "params": {"water": 0.34, "rooms": 12}
+    },
+    {
+      "id": "forest",
+      "name": "The Overgrown Chancel",
+      "names": ["The Overgrown Chancel", "The Green Cathedral", "Rootfall", "The Choking Garden"],
+      "generator": "forest",
+      "ambient": 52,
+      "description": "The forest has eaten the temple and learned its hymns.",
+      "palette": {"wall": "#3f6b46", "wall2": "#2b4b31", "floor": "#7fa262", "accent": "#e0b45c", "dark": "#07100a", "glow": "#b8ff7f"},
+      "monsters": ["thorn_hound", "sporeling", "bark_knight", "giant_spider", "will_o_wisp"],
+      "hazards": ["wildfire", "spore_cloud"],
+      "params": {"trees": 0.18, "clearings": 7}
+    },
+    {
+      "id": "ice",
+      "name": "The Hushed Glacier",
+      "names": ["The Hushed Glacier", "The Winter Scriptorium", "Frostbite Gallery", "The Glass Orchard"],
+      "generator": "ice",
+      "ambient": 62,
+      "description": "Sound arrives late here. So does pain.",
+      "palette": {"wall": "#7fa8bf", "wall2": "#5a7d92", "floor": "#cfe4ef", "accent": "#8fd8e8", "dark": "#081016", "glow": "#bfe8ff"},
+      "monsters": ["frost_wolf", "ice_wisp", "frozen_pilgrim", "yeti", "snow_witch"],
+      "hazards": ["ice_slick", "avalanche"],
+      "params": {"ice": 0.2, "rooms": 10}
+    },
+    {
+      "id": "lava",
+      "name": "The Ember Foundry",
+      "names": ["The Ember Foundry", "The Molten Choir", "Slagfall", "The Red Forge"],
+      "generator": "lava",
+      "ambient": 78,
+      "description": "The air tastes of iron. Everything is a little too warm to touch.",
+      "palette": {"wall": "#5c3a34", "wall2": "#422824", "floor": "#9e7a68", "accent": "#ff8c42", "dark": "#120604", "glow": "#ffb347"},
+      "monsters": ["fire_imp", "magma_hound", "forge_golem", "ash_wraith", "lava_slug"],
+      "hazards": ["lava", "steam_vent"],
+      "params": {"lava": 0.12, "rooms": 13}
+    },
+    {
+      "id": "haunted",
+      "name": "The Hollow Court",
+      "names": ["The Hollow Court", "The Widow's Ballroom", "The Silent Choir", "The Last Masquerade"],
+      "generator": "crypt",
+      "ambient": 12,
+      "description": "A palace of dust and etiquette. The guests never left.",
+      "palette": {"wall": "#4a3f5c", "wall2": "#332b42", "floor": "#8f86a0", "accent": "#c07fff", "dark": "#07050c", "glow": "#c07fff"},
+      "monsters": ["ghost", "wraith", "banshee", "thrall", "bone_dancer"],
+      "hazards": ["fear_miasma", "cursed_ground"],
+      "params": {"room_density": 0.5, "lit_rooms": 0.1}
+    },
+    {
+      "id": "void",
+      "name": "The Hollow Throne",
+      "names": ["The Hollow Throne"],
+      "generator": "void",
+      "ambient": 8,
+      "description": "There is no floor beneath the floor. The king has been waiting.",
+      "palette": {"wall": "#2a2438", "wall2": "#1a1626", "floor": "#5f5870", "accent": "#ff4f7f", "dark": "#020104", "glow": "#ff4f7f"},
+      "monsters": ["void_herald", "nothing", "echo_knight"],
+      "hazards": ["unravel", "gravity_well"],
+      "params": {"rooms": 1}
+    }
+  ],
+  "schedule": [
+    "crypt", "crypt", "crypt", "crypt",
+    "caves", "caves", "caves", "caves",
+    "flooded", "flooded", "flooded",
+    "forest", "forest", "forest", "forest",
+    "ice", "ice", "ice",
+    "lava", "lava", "lava", "lava",
+    "haunted", "haunted", "haunted", "haunted",
+    "void"
+  ],
+  "bosses": {
+    "5": "boss_gaoler",
+    "10": "boss_tide",
+    "15": "boss_root",
+    "20": "boss_forge",
+    "25": "boss_pale_king",
+    "27": "boss_hollow_king"
+  }
+}

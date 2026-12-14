@@ -1,0 +1,184 @@
+{
+  "spells": [
+    {
+      "id": "firebolt", "name": "Firebolt", "school": "fire", "kind": "damage",
+      "mp": 4, "range": 7, "radius": 0, "target": "enemy", "dice": "2d6", "element": "fire",
+      "effects": [{"status": "burning", "chance": 0.3, "turns": 3}],
+      "glyph": "*", "color": "#ff8c42", "classes": ["mage"], "level": 1,
+      "desc": "A lance of flame. Sets dry things on fire."
+    },
+    {
+      "id": "fireball", "name": "Fireball", "school": "fire", "kind": "damage",
+      "mp": 9, "range": 8, "radius": 2, "target": "tile", "dice": "3d6", "element": "fire",
+      "effects": [{"status": "burning", "chance": 0.5, "turns": 3}],
+      "glyph": "●", "color": "#ff6b35", "classes": ["mage"], "level": 4,
+      "desc": "A small sun with opinions. Explodes in a 2-tile radius."
+    },
+    {
+      "id": "ice_shard", "name": "Ice Shard", "school": "frost", "kind": "damage",
+      "mp": 4, "range": 7, "radius": 0, "target": "enemy", "dice": "2d5", "element": "cold",
+      "effects": [{"status": "chilled", "chance": 0.4, "turns": 3}],
+      "glyph": "*", "color": "#8fd8e8", "classes": ["mage"], "level": 1,
+      "desc": "A splinter of glacier. Slows what it does not kill."
+    },
+    {
+      "id": "frost_nova", "name": "Frost Nova", "school": "frost", "kind": "damage",
+      "mp": 10, "range": 0, "radius": 3, "target": "self", "dice": "2d8", "element": "cold",
+      "effects": [{"status": "frozen", "chance": 0.3, "turns": 2}],
+      "glyph": "❄", "color": "#bfe8ff", "classes": ["mage"], "level": 5,
+      "desc": "The air around you remembers winter."
+    },
+    {
+      "id": "lightning_bolt", "name": "Lightning Bolt", "school": "storm", "kind": "damage",
+      "mp": 7, "range": 9, "radius": 0, "target": "enemy", "dice": "3d7", "element": "lightning",
+      "effects": [{"status": "stunned", "chance": 0.15, "turns": 1}],
+      "glyph": "↯", "color": "#bfe8ff", "classes": ["mage"], "level": 3,
+      "desc": "A straight line of bad weather. Conducts through water."
+    },
+    {
+      "id": "spark", "name": "Spark", "school": "storm", "kind": "damage",
+      "mp": 2, "range": 6, "radius": 0, "target": "enemy", "dice": "1d6", "element": "lightning",
+      "glyph": "·", "color": "#e0b45c", "classes": ["mage"], "level": 1,
+      "desc": "A rude little jolt."
+    },
+    {
+      "id": "chain_lightning", "name": "Chain Lightning", "school": "storm", "kind": "damage",
+      "mp": 12, "range": 8, "radius": 2, "target": "enemy", "dice": "2d6", "element": "lightning",
+      "effects": [{"status": "stunned", "chance": 0.2, "turns": 1}],
+      "glyph": "↯", "color": "#dff4ff", "classes": ["mage"], "level": 6,
+      "desc": "Jumps to nearby enemies, losing a little fury each time."
+    },
+    {
+      "id": "acid_splash", "name": "Acid Splash", "school": "alchemy", "kind": "damage",
+      "mp": 5, "range": 6, "radius": 1, "target": "tile", "dice": "2d5", "element": "acid",
+      "effects": [{"status": "poison", "chance": 0.5, "turns": 4}],
+      "glyph": "*", "color": "#8fd8a8", "classes": ["mage"], "level": 2,
+      "desc": "A splash of something that regrets being a liquid."
+    },
+    {
+      "id": "heal", "name": "Mend", "school": "life", "kind": "heal",
+      "mp": 6, "range": 0, "radius": 0, "target": "self", "dice": "2d8+6", "element": "holy",
+      "glyph": "+", "color": "#8fd8a8", "classes": ["mage"], "level": 2,
+      "desc": "Closes wounds with borrowed time."
+    },
+    {
+      "id": "bless", "name": "Bless", "school": "life", "kind": "buff",
+      "mp": 6, "range": 6, "radius": 0, "target": "ally", "dice": "0",
+      "effects": [{"status": "blessed", "chance": 1.0, "turns": 25}],
+      "glyph": "✧", "color": "#e0b45c", "classes": ["mage"], "level": 3,
+      "desc": "A small, stubborn goodness."
+    },
+    {
+      "id": "blink", "name": "Blink", "school": "arcane", "kind": "teleport",
+      "mp": 5, "range": 7, "radius": 0, "target": "tile", "dice": "0",
+      "glyph": "◌", "color": "#c07fff", "classes": ["mage"], "level": 2,
+      "desc": "Step through the space between spaces."
+    },
+    {
+      "id": "magic_missile", "name": "Magic Missile", "school": "arcane", "kind": "damage",
+      "mp": 3, "range": 8, "radius": 0, "target": "enemy", "dice": "1d4+2", "element": "arcane",
+      "glyph": "✧", "color": "#8f7fbf", "classes": ["mage"], "level": 1,
+      "desc": "It never misses, which is the only thing it has."
+    },
+    {
+      "id": "raise_dead", "name": "Raise Dead", "school": "necromancy", "kind": "summon",
+      "mp": 8, "range": 3, "radius": 0, "target": "tile", "dice": "0",
+      "summon": "skeleton", "duration": 80,
+      "glyph": "†", "color": "#b8a0d8", "classes": ["necromancer"], "level": 1,
+      "desc": "Borrow a body. It will want it back."
+    },
+    {
+      "id": "soul_drain", "name": "Soul Drain", "school": "necromancy", "kind": "damage",
+      "mp": 5, "range": 5, "radius": 0, "target": "enemy", "dice": "2d5", "element": "necrotic",
+      "lifesteal": 0.6, "glyph": "◉", "color": "#c07fff", "classes": ["necromancer"], "level": 1,
+      "desc": "Pulls the warm part out and keeps it."
+    },
+    {
+      "id": "fear", "name": "Fear", "school": "necromancy", "kind": "debuff",
+      "mp": 6, "range": 6, "radius": 1, "target": "tile", "dice": "0",
+      "effects": [{"status": "weakened", "chance": 1.0, "turns": 8}],
+      "glyph": "?", "color": "#8f7fbf", "classes": ["necromancer"], "level": 2,
+      "desc": "A shape the mind refuses to finish drawing."
+    },
+    {
+      "id": "bone_spear", "name": "Bone Spear", "school": "necromancy", "kind": "damage",
+      "mp": 5, "range": 9, "radius": 0, "target": "enemy", "dice": "2d7", "element": "physical",
+      "glyph": "→", "color": "#e8e3d5", "classes": ["necromancer"], "level": 3,
+      "desc": "A long, pointed opinion about distance."
+    },
+    {
+      "id": "hunters_mark", "name": "Hunter's Mark", "school": "wild", "kind": "debuff",
+      "mp": 3, "range": 9, "radius": 0, "target": "enemy", "dice": "0",
+      "effects": [{"status": "cursed", "chance": 1.0, "turns": 15}],
+      "glyph": "◎", "color": "#b8ff7f", "classes": ["ranger"], "level": 1,
+      "desc": "You have decided how this ends."
+    },
+    {
+      "id": "volley", "name": "Volley", "school": "wild", "kind": "damage",
+      "mp": 7, "range": 8, "radius": 2, "target": "tile", "dice": "2d5", "element": "physical",
+      "glyph": "➶", "color": "#b8ff7f", "classes": ["ranger"], "level": 3,
+      "desc": "Enough arrows to make a small weather event."
+    },
+    {
+      "id": "thorn_grasp", "name": "Thorn Grasp", "school": "wild", "kind": "damage",
+      "mp": 5, "range": 6, "radius": 0, "target": "enemy", "dice": "1d8", "element": "physical",
+      "effects": [{"status": "slow", "chance": 0.6, "turns": 4}],
+      "glyph": "♣", "color": "#7faf6f", "classes": ["ranger"], "level": 2,
+      "desc": "The ground takes an interest in their ankles."
+    },
+    {
+      "id": "smite", "name": "Smite", "school": "holy", "kind": "damage",
+      "mp": 6, "range": 2, "radius": 0, "target": "enemy", "dice": "2d8+2", "element": "holy",
+      "glyph": "✧", "color": "#e0b45c", "classes": ["warrior"], "level": 3,
+      "desc": "A blow with a verdict attached."
+    },
+    {
+      "id": "shield", "name": "Shield", "school": "arcane", "kind": "buff",
+      "mp": 5, "range": 0, "radius": 0, "target": "self", "dice": "0",
+      "effects": [{"status": "shielded", "chance": 1.0, "turns": 20}],
+      "glyph": "◈", "color": "#7fd8ff", "classes": ["mage"], "level": 3,
+      "desc": "A hard thought between you and the world."
+    },
+    {
+      "id": "haste", "name": "Haste", "school": "arcane", "kind": "buff",
+      "mp": 8, "range": 0, "radius": 0, "target": "self", "dice": "0",
+      "effects": [{"status": "haste", "chance": 1.0, "turns": 15}],
+      "glyph": "»", "color": "#bfe8ff", "classes": ["mage"], "level": 5,
+      "desc": "The world takes its time. You do not."
+    },
+    {
+      "id": "invisibility", "name": "Unseen", "school": "arcane", "kind": "buff",
+      "mp": 9, "range": 0, "radius": 0, "target": "self", "dice": "0",
+      "effects": [{"status": "invisible", "chance": 1.0, "turns": 20}],
+      "glyph": "◌", "color": "#c8c0ff", "classes": ["mage"], "level": 6,
+      "desc": "Not gone. Merely unremarkable to the light."
+    },
+    {
+      "id": "teleport_self", "name": "Displace", "school": "arcane", "kind": "teleport",
+      "mp": 10, "range": 0, "radius": 0, "target": "self_random", "dice": "0",
+      "glyph": "◌", "color": "#c07fff", "classes": ["mage"], "level": 7,
+      "desc": "The dungeon blinks and you are somewhere else."
+    },
+    {
+      "id": "summon_wolf", "name": "Call the Hunt", "school": "wild", "kind": "summon",
+      "mp": 7, "range": 2, "radius": 0, "target": "tile", "dice": "0",
+      "summon": "thorn_hound", "duration": 100,
+      "glyph": "♣", "color": "#b8ff7f", "classes": ["ranger"], "level": 4,
+      "desc": "Something answers. It has been waiting."
+    },
+    {
+      "id": "life_tap", "name": "Life Tap", "school": "blood", "kind": "damage",
+      "mp": 0, "range": 6, "radius": 0, "target": "enemy", "dice": "2d6", "element": "necrotic",
+      "hp_cost": 6, "lifesteal": 0.5,
+      "glyph": "◉", "color": "#e05d6f", "classes": ["necromancer"], "level": 4,
+      "desc": "Pay with the red stuff. It is only borrowed anyway."
+    },
+    {
+      "id": "earthquake", "name": "Earthquake", "school": "earth", "kind": "damage",
+      "mp": 12, "range": 0, "radius": 4, "target": "self", "dice": "2d10", "element": "physical",
+      "effects": [{"status": "stunned", "chance": 0.4, "turns": 2}],
+      "glyph": "▚", "color": "#a88f5f", "classes": ["warrior"], "level": 8,
+      "desc": "The floor files a complaint against everyone nearby."
+    }
+  ]
+}

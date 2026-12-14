@@ -1,0 +1,149 @@
+{
+  "_comment": "Crafting recipes are consumed by systems/crafting.py. station is 'alchemy' (ALTAR/ALCHEMY tile) or 'forge' (CAMPFIRE/lava-side). Ingredients are item base ids; quantities default to 1.",
+  "recipes": [
+    {
+      "id": "brew_healing",
+      "name": "Brew Healing Draught",
+      "station": "alchemy",
+      "ingredients": ["herb_blue", "crystal_dust"],
+      "result": "potion_healing",
+      "count": 1,
+      "desc": "Crush blue herb into mineral dust. The oldest medicine in the dark."
+    },
+    {
+      "id": "brew_mana",
+      "name": "Steep Mana Tea",
+      "station": "alchemy",
+      "ingredients": ["herb_blue", "mushroom_blue"],
+      "result": "potion_mana",
+      "count": 1,
+      "desc": "A cold blue tea that makes the fingertips hum."
+    },
+    {
+      "id": "brew_might",
+      "name": "Distill Might",
+      "station": "alchemy",
+      "ingredients": ["herb_red", "monster_eye"],
+      "result": "potion_might",
+      "count": 1,
+      "desc": "The eye keeps looking at you from the bottle."
+    },
+    {
+      "id": "brew_antidote",
+      "name": "Boil Antidote",
+      "station": "alchemy",
+      "ingredients": ["herb_blue", "ash_root"],
+      "result": "potion_antidote",
+      "count": 1,
+      "desc": "Bitter enough to scare the poison out."
+    },
+    {
+      "id": "brew_ember_ward",
+      "name": "Ember Ward",
+      "station": "alchemy",
+      "ingredients": ["ash_root", "crystal_dust"],
+      "result": "potion_fire_resist",
+      "count": 1,
+      "desc": "Ash remembers every fire it survived."
+    },
+    {
+      "id": "brew_elixir_life",
+      "name": "Elixir of Life",
+      "station": "alchemy",
+      "ingredients": ["potion_healing", "monster_eye", "crystal_dust"],
+      "result": "elixir_life",
+      "count": 1,
+      "desc": "A dram of something that refuses to stay dead."
+    },
+    {
+      "id": "brew_ration",
+      "name": "Press Trail Rations",
+      "station": "alchemy",
+      "ingredients": ["mushroom_red", "herb_red"],
+      "result": "ration",
+      "count": 2,
+      "desc": "Dense, dry, and better than starving."
+    },
+    {
+      "id": "scribe_identify",
+      "name": "Scribe Identification",
+      "station": "alchemy",
+      "ingredients": ["crystal_dust", "herb_blue", "void_salt"],
+      "result": "scroll_identify",
+      "count": 1,
+      "desc": "Ink that knows the true name of things."
+    },
+    {
+      "id": "scribe_blink",
+      "name": "Scribe Blink",
+      "station": "alchemy",
+      "ingredients": ["void_salt", "crystal_dust"],
+      "result": "scroll_teleport",
+      "count": 1,
+      "desc": "A short step sideways through elsewhere."
+    },
+    {
+      "id": "scribe_fireball",
+      "name": "Scribe Fireball",
+      "station": "alchemy",
+      "ingredients": ["ash_root", "crystal_dust", "herb_red"],
+      "result": "scroll_fireball",
+      "count": 1,
+      "desc": "The margin of the page is already singed."
+    },
+    {
+      "id": "forge_torch",
+      "name": "Forge Torch Bundle",
+      "station": "forge",
+      "ingredients": ["ash_root", "ration"],
+      "result": "torch",
+      "count": 2,
+      "desc": "Fat and ash bound to a stick. Light is a weapon."
+    },
+    {
+      "id": "forge_warding_amulet",
+      "name": "Solder Warding Amulet",
+      "station": "forge",
+      "ingredients": ["amulet_ward", "crystal_dust", "monster_eye"],
+      "result": "amulet_ward",
+      "count": 1,
+      "desc": "Reinforce the chain; the ward is only as strong as its clasp."
+    },
+    {
+      "id": "forge_vigor_ring",
+      "name": "Set Vigor Ring",
+      "station": "forge",
+      "ingredients": ["ring_vigor", "crystal_dust", "herb_red"],
+      "result": "ring_vigor",
+      "count": 1,
+      "desc": "Heat the band until the stone drinks the herb's color."
+    },
+    {
+      "id": "forge_spark_wand",
+      "name": "Charge a Spark Wand",
+      "station": "forge",
+      "ingredients": ["apprentice_staff", "crystal_dust", "ash_root"],
+      "result": "wand_spark",
+      "count": 1,
+      "desc": "Split the staff, bind the core, and let it crackle."
+    },
+    {
+      "id": "forge_bone_key",
+      "name": "Carve a Bone Key",
+      "station": "forge",
+      "ingredients": ["key_iron", "monster_eye", "void_salt"],
+      "result": "key_bone",
+      "count": 1,
+      "desc": "Locks in the crypt remember older shapes than iron."
+    },
+    {
+      "id": "forge_gravewalker_staff",
+      "name": "Reassemble the Gravewalker Staff",
+      "station": "forge",
+      "ingredients": ["gravewalker_signet", "void_salt", "crystal_dust", "ash_root"],
+      "result": "gravewalker_staff",
+      "count": 1,
+      "desc": "The set wants to be whole. It pulls the dust into a spine."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "neon-depths"
+version = "1.0.0"
+description = "NEON DEPTHS — an ambitious truecolor terminal roguelike"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["textual>=5.0"]
+
+[project.scripts]
+neon-depths = "game.__main__:main"
+rogue = "game.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["game*"]
+
+[tool.setuptools.package-data]
+"game.data" = ["*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["game/tests"]
+addopts = "-q"

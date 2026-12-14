@@ -1,0 +1,169 @@
+{
+  "_comment": "Offline narrative content. The optional LLM narrator (llm.py) uses the prompts in narrator.system_prompt plus this text as style anchors. Every key here must be optional and safe to ignore.",
+  "title": "NEON DEPTHS",
+  "tagline": "Twenty-seven floors down, something is still dreaming.",
+  "intro": [
+    "They lowered the first torch into the shaft and it came back blue.",
+    "That was four hundred years ago. The city above has since built a second city on the ruins of the first, and a third on top of that, and none of them speak about the stairwell in the old market.",
+    "You are not the first delver. The walls are full of the others."
+  ],
+  "victory": [
+    "The Hollow Crown cracks. For one breath the whole dungeon inhales.",
+    "Then the floors collapse upward, one after another, like a spine remembering how to stand.",
+    "You climb into a dawn that has been waiting a very long time. Behind you, the stairwell is only a stairwell."
+  ],
+  "death_epitaphs": [
+    "The dark kept what it was owed.",
+    "Somewhere above, a tavern keeps your tab open.",
+    "The dungeon adds your name to a wall already crowded with names.",
+    "You were doing so well, too.",
+    "Your torch is still burning. That is the cruel part.",
+    "The shaft exhales. It sounds almost like relief.",
+    "Another set of footprints stops."
+  ],
+  "death_causes": {
+    "lava": "The floor was a lie with a warm smile.",
+    "chasm": "A long fall and a short lesson in edges.",
+    "poison": "The venom was patient. You were not.",
+    "burning": "Fire does not negotiate with armor.",
+    "frozen": "The cold took its time, which is worse.",
+    "bleeding": "A trail of red ends at a wall.",
+    "drowning": "The water was deeper than the map promised.",
+    "ghost": "It passed through your ribs like a rumor.",
+    "boss": "The floor boss had been practicing on better delvers.",
+    "hunger": "The dark is patient, but the body is not.",
+    "trap": "The floor clicked. You had one more step to think about it."
+  },
+  "floor_intro": {
+    "crypt": [
+      "The air tastes of old candles. Names are scratched into every stone.",
+      "Someone has stacked the bones into neat rows. The rows are new.",
+      "Water drips in a rhythm too regular to be water."
+    ],
+    "caves": [
+      "The walls lean close, as if listening.",
+      "Your torchlight finds a hundred small eyes, then none.",
+      "The floor is warm here. Nothing should be warm here."
+    ],
+    "flooded": [
+      "Black water climbs the walls. Your reflection arrives before you do.",
+      "A bell rings underwater, slow and patient.",
+      "The corridor is a canal now. Something long moves beneath it."
+    ],
+    "forest": [
+      "Roots have split the masonry and kept growing. The dark is green here.",
+      "The leaves are always moving. There is no wind.",
+      "A grove grows around a well. The well has been fed."
+    ],
+    "ice": [
+      "Your breath hangs in the air like a second torch.",
+      "The walls are blue glass. Shapes are frozen inside them.",
+      "Somewhere ahead, a glacier is counting down."
+    ],
+    "lava": [
+      "The stone glows at the seams. Your boots are already complaining.",
+      "A river of fire turns a wheel that no longer pumps anything.",
+      "The heat presses on your eyes like thumbs."
+    ],
+    "haunted": [
+      "The corridor repeats itself, but the furniture moves.",
+      "Someone is crying in the walls. They stop when you listen.",
+      "Your shadow arrives a half-step late."
+    ],
+    "void": [
+      "There is no floor, only the agreement that you are standing on one.",
+      "The dark has edges here. They are very sharp.",
+      "Something enormous turns over in its sleep."
+    ]
+  },
+  "boss_intro": {
+    "boss_gaoler": "The Gaoler has kept this door for two hundred years. He has never once lost a prisoner. He has never once been relieved.",
+    "boss_tide": "The Tide That Remembers was once a river. Then the city drowned it. Now it remembers every coin, every face, every promise dropped in the water.",
+    "boss_root": "The Root of All Sorrows grew from a seed planted at a funeral. It has been eating the mourners ever since.",
+    "boss_forge": "The Forge That Hungers was built to make weapons for a war that ended before the first sword was finished. It is still taking orders.",
+    "boss_pale_king": "The Pale King ruled a kingdom of one. He is still holding court. The court is the dungeon.",
+    "boss_hollow_king": "There is nothing under the crown. There has never been anything under the crown. That is the crown's only law."
+  },
+  "shrine_text": [
+    "A cold flame burns on the altar. It leans toward you when you kneel.",
+    "The shrine remembers a different you, and is disappointed.",
+    "Coins in the bowl. Blood on the rim. A bargain either way.",
+    "The idol has been repaired many times. The repairs are older than the idol.",
+    "A voice like a filing cabinet says: 'STATE YOUR NEED.'"
+  ],
+  "shop_greetings": [
+    "You break it, you buy it. You bleed on it, you also buy it.",
+    "Fresh stock. Mostly. Some of it still moves.",
+    "Gold first. Questions later. No refunds in the afterlife.",
+    "I don't ask where it came from. You don't ask what it does.",
+    "The last delver traded me a very nice sword and a very bad decision."
+  ],
+  "narrator": {
+    "system_prompt": "You are the dungeon's voice in NEON DEPTHS, a dark-fantasy terminal roguelike. Speak in second person, present tense, in one or two short sentences. Be concrete, dry, and a little cruel. Never explain game mechanics. Never mention being an AI. Use the provided lore as style anchors, not as a script.",
+    "low_hp": [
+      "Your blood is making a map of the floor.",
+      "Something in your chest is keeping time badly.",
+      "The torch is not the only thing flickering."
+    ],
+    "hunger": [
+      "Your stomach has begun negotiating with the dark.",
+      "You could eat. You could also keep walking. One of these is a mistake.",
+      "The ration in your pack has started to feel like a person."
+    ],
+    "levelup": [
+      "Something clicks into place that was never there before.",
+      "The dungeon notices you getting harder to kill.",
+      "You understand a little more of what the dark is doing."
+    ],
+    "ambient": [
+      "A door closes somewhere it should not.",
+      "The dust is undisturbed except for your footprints and one other set.",
+      "The wall is warm. You decide not to mention it to yourself.",
+      "A coin rolls to a stop in front of you. Heads.",
+      "Your torch gutters, then remembers its job."
+    ],
+    "combat": [
+      "The dark takes a step closer.",
+      "Steel finds something that was not expecting to be found.",
+      "A sound like a wet book closing.",
+      "The dungeon has been waiting for this."
+    ],
+    "item_found": [
+      "It was left here for a reason. Possibly a warning.",
+      "The dust has not touched it. That is either good or very bad.",
+      "It is warm. Nothing down here is warm without a reason."
+    ],
+    "secret_found": [
+      "The wall was a door pretending to be a wall.",
+      "A draft from nowhere. Then a seam. Then a room.",
+      "The dungeon keeps secrets the way a body keeps scars."
+    ],
+    "lore_snippets": [
+      "The city above sends its dead down here to be forgotten. The dead have other plans.",
+      "Every floor was built by a different hand. None of the hands are still attached.",
+      "The stairwells are older than the floors. The floors grew around them.",
+      "A brass plate at the bottom of the shaft reads: 'THANK YOU FOR YOUR PATIENCE.'",
+      "The dungeon's blue light is not fire, not fungus, and not entirely light.",
+      "The Hollow Crown was made from the first door this place ever closed.",
+      "Delvers who reach floor ten start hearing their own voices from below.",
+      "The water on the flooded floors is not flowing toward the sea. It is flowing toward the throne."
+    ]
+  },
+  "class_lore": {
+    "warrior": "You learned to hold a line before you learned to hold a conversation.",
+    "rogue": "Every locked door is a personal insult. Every unlocked door is an opportunity.",
+    "mage": "You read the wrong book at the right age and never recovered.",
+    "ranger": "The surface has beasts. The depths have worse beasts. You have a bow for both.",
+    "necromancer": "The dead are the only coworkers who never ask for a raise."
+  },
+  "daily_line": "The same dungeon for everyone. Same seed. Same dark. Different choices.",
+  "tips": [
+    "Doors block line of sight. You can fight a crowd one at a time from a doorway.",
+    "Water conducts lightning. This is useful. It is also not always useful.",
+    "Fire spreads through grass, webs, and oil. You can make a corridor into a furnace.",
+    "Unidentified potions are cheaper than funerals. Usually.",
+    "A sleeping monster can be avoided. A woken pack cannot.",
+    "Locked doors want keys. Vault doors want keys and nerve.",
+    "The stairs are a way out and a way deeper in. Choose before the floor chooses."
+  ]
+}
