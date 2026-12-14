@@ -1,5 +1,7 @@
 # NEON DEPTHS
 
+![Gameplay](docs/gameplay.gif)
+
 A deterministic, data-driven terminal roguelike built with **Python 3.14 + Textual (Rich truecolor)**. Explore 27 floors across 8 biomes, fight 60+ monsters, collect loot, and reach the Hollow King.
 
 > Run in an interactive terminal. The game uses a full TUI (Textual).
