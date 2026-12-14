@@ -118,7 +118,7 @@ TILE_DEFS: dict[int, TileDef] = {
                             status_on_enter="wet", description="Black, deep water."),
     TileType.LAVA: _d("lava", "≈", "#ff6b35", liquid="lava", damage=12,
                       damage_element="fire", status_on_enter="burning",
-                      description="Molten rock. Do not touch."),
+                      walkable=False, description="Molten rock. Do not touch."),
     TileType.CHASM: _d("chasm", "▓", "#05070b", walkable=False, transparent=True,
                        description="A bottomless drop."),
 
